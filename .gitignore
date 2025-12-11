@@ -1,0 +1,28 @@
+```
+# Logs and temp files
+*.log
+
+# Database files
+*.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editors
+.vscode/
+.idea/
+
+# Build/dist directories
+dist/
+build/
+```
